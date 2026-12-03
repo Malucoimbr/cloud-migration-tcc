@@ -1,0 +1,17 @@
+{
+  "P18": {
+    "apoio": "Bibliotecas de terceiros são códigos prontos, criados por outras empresas ou pela comunidade, que o sistema aproveita para não fazer tudo do zero (por exemplo, para gerar PDFs, enviar e-mails ou processar pagamentos). Alguns serviços de nuvem impõem limites, como tempo máximo de execução, pouca memória ou proibição de instalar certos programas. Uma biblioteca que dependa disso pode deixar de funcionar e precisar ser trocada."
+  },
+  "P11": {
+    "apoio": "Provedores de nuvem (por exemplo, AWS, Microsoft Azure ou Google Cloud) oferecem serviços próprios, que só funcionam dentro de cada provedor. Quando um sistema passa a usar esses serviços, trocar de provedor depois pode exigir adaptar partes dele."
+  },
+  "P15": {
+    "apoio": "Serviços de nuvem que cuidam da infraestrutura para a empresa (servidores, atualizações, segurança) costumam ser compatíveis (ou seja, \"suportar\") apenas certas linguagens de programação e certas versões delas. Por exemplo, um serviço pode ser compatível com Python 3.12, mas não com a versão 3.7. Se o sistema usar uma versão não compatível, pode ser necessário atualizá-lo ou adaptá-lo antes da migração."
+  },
+  "P16": {
+    "apoio": "O banco de dados é onde o sistema guarda suas informações (clientes, pedidos, estoque). Exemplos: MySQL, PostgreSQL, SQL Server. Nem todo banco de dados está disponível em todos os serviços de nuvem. Se o seu não estiver, pode ser preciso trocá-lo e adaptar o sistema."
+  },
+  "P17": {
+    "apoio": "Middleware são programas que ficam \"no meio do caminho\" e fazem sistemas conversarem entre si, como um que envia pedidos da loja virtual para o estoque, ou um que gerencia filas de mensagens. Os serviços de nuvem costumam oferecer opções prontas para essas funções, mas nem sempre dá para trocar um pelo outro sem mexer no sistema."
+  }
+}
