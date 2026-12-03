@@ -4,6 +4,9 @@ Este projeto é um Guia Prático de Suporte à Decisão para estratégias de mig
 
 O objetivo é apoiar a avaliação e a comparação de estratégias de migração, considerando critérios, requisitos e características de cada cenário.
 
+<img width="1892" height="944" alt="image" src="https://github.com/user-attachments/assets/8b8c4d91-10d5-401c-ac5f-5c96fb5392f4" />
+
+
 ## Development
 
 Para executar o projeto localmente, você precisa ter Node.js e npm instalados. Caso necessário, você pode instalar o Node.js usando [nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
